@@ -1,0 +1,3 @@
+Meldestufe 1 2 3 4
+290 cm 380 cm 650 cm 800 cm
+(HQ2) (HQ5) (HQ20) (HQ50)
