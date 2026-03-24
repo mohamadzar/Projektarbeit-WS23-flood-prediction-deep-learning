@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 2023 Winter Semesterprojekt Datenflut
 
 ## Beteiligte:
@@ -40,3 +41,7 @@ Quelle: Landesamt für Umwelt- und Arbeitsschutz.
 ### Lufttemperaturen, relative Luftfeuchten, Niederschläge und Windgeschwindigkeiten (Station Saarbrücken-Ensheim)
 
 Quelle: Deutscher Wetterdienst.
+=======
+# Projektarbeit-WS23-flood-prediction-deep-learning
+Deep learning models for flood prediction, water level forecasting, and anomaly detection using real environmental data.
+>>>>>>> 0f27e071fc75ab762ca1b1311365f09ecf9e00bc
